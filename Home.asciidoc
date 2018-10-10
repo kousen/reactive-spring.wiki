@@ -56,6 +56,21 @@ Alternatively, you can add this file to each project's root. That will work, but
 
 We'll go over how to use Gradle during the class. If you prefer to use Maven, you're welcome to do so, but if you run into any difficulties you'll have to solve them yourself.
 
+== Importing into an IDE
+
+For any GitHub repo that I'm providing, to import into IntellIJ IDEA:
+
+- Select import (or open if a project is already open)
+- Navigate to the `build.gradle` file
+- Accept all the defaults (although I select 'use auto-import')
+
+For Eclipse-based tools, like Spring Tool Suite (STS):
+
+- Open a console in the root of the project
+- Invoke: `> gradlew cleanEclipse eclipse`
+- In STS, File -> Import... -> General -> Existing Projects Into Workspace
+- Navigate to the root directory of the project and select ok
+
 == Reactive Streams
 
 The specification is located at http://www.reactive-streams.org/ . The spec is designed for "asynchronous stream processing with non-blocking back pressure", both for Java and JavaScript.
