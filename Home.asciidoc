@@ -125,6 +125,19 @@ Solutions to Reactive Officers demo:
 https://github.com/kousen/reactive-officers 
 
 
+New reactive driver for relational databases project: 
+https://github.com/r2dbc[R2DBC], Reactive Relational Database Connectivity
+
+Home page is at https://r2dbc.io (currently redirects to GitHub project lined above).
+
+InfoQ article:
+
+https://www.infoq.com/news/2018/10/springone-r2dbc
+
+Blog post at Spring:
+
+https://spring.io/blog/2018/09/27/the-reactive-revolution-at-springone-platform-2018-part-1-n
+
 == Functional Java
 
 In Java 8+, there is a package called java.util.function that contains "functional interfaces" that are used in the rest of the API.
