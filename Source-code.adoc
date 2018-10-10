@@ -1,4 +1,0 @@
-== Selected source code examples
-:source-highlighter: highlightjs
-:source-language: java
-
