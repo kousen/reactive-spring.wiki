@@ -136,10 +136,6 @@ WebFlux supports two programming models:
 - Annotated controllers, using annotations similar to those for Web MVC
 - Functional endpoints, using "handlers" and "router functions"
 
-Solutions to Reactive Officers demo:
-https://github.com/kousen/reactive-officers 
-
-
 New reactive driver for relational databases project: 
 https://github.com/r2dbc[R2DBC], Reactive Relational Database Connectivity
 
