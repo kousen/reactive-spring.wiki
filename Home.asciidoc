@@ -197,10 +197,11 @@ https://learning.oreilly.com/learning-paths/learning-path-spring/9781492055334/
 * Learning Spring Boot 2.0, Greg Turnquist (Packt Publishing)
 https://www.safaribooksonline.com/library/view/learning-spring-boot/9781786463784/
 
-* Spring in Action, 4th edition, Craig Walls (Manning)
-https://www.safaribooksonline.com/library/view/spring-in-action/9781617291203/
+* _Spring in Action, 5th edition_ (Manning)
+https://www.manning.com/books/spring-in-action-fifth-edition
 
- ** Note that _Spring in Action, 5th edition_ is now available at https://www.manning.com/books/spring-in-action-fifth-edition . Its official release date is 17 Oct 2018, so it is not yet available on Safari. Expect it to show up soon, however.
+* Kotlin Cookbook, me, O'Reilly
+https://learning.oreilly.com/library/view/kotlin-cookbook/9781492046660/
 
 * Modern Java Recipes, me, O'Reilly
 http://shop.oreilly.com/product/0636920056669.do
@@ -213,3 +214,6 @@ https://www.manning.com/books/making-java-groovy
 
 * Servlet and Reactive Stacks in Spring Framework 5
 https://www.infoq.com/articles/Servlet-and-Reactive-Stacks-Spring-Framework-5
+
+* Trisha Gee videos on Reactive Spring Boot using IntelliJ IDEA
+https://www.youtube.com/watch?v=coM6wWKau5E (part 1, other parts linked from there)
