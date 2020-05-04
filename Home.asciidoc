@@ -200,6 +200,11 @@ https://www.safaribooksonline.com/library/view/learning-spring-boot/978178646378
 * _Spring in Action, 5th edition_ (Manning)
 https://www.manning.com/books/spring-in-action-fifth-edition
 
+* _Fundamentals of Software Architecture_, Ford and Richards, O'Reilly
+https://learning.oreilly.com/library/view/fundamentals-of-software/9781492043447/
+
+
+
 * Kotlin Cookbook, me, O'Reilly
 https://learning.oreilly.com/library/view/kotlin-cookbook/9781492046660/
 
