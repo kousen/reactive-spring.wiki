@@ -122,7 +122,7 @@ In general, Spring provides a managed infrastructure for your app.
 
 Spring home page is https://spring.io .
 
-Docs for current (5.1.0.GA) version:
+Docs for 5.1.0.GA version:
 
 - https://docs.spring.io/spring/docs/5.1.0.RELEASE/spring-framework-reference/
 - https://docs.spring.io/spring/docs/5.1.0.RELEASE/javadoc-api/
@@ -203,7 +203,8 @@ https://www.manning.com/books/spring-in-action-fifth-edition
 * _Fundamentals of Software Architecture_, Ford and Richards, O'Reilly
 https://learning.oreilly.com/library/view/fundamentals-of-software/9781492043447/
 
-
+* _Hacking with Spring Boot 2.3: Reactive Edition_, Greg Turnquist, self-published
+https://www.amazon.com/Hacking-Spring-Boot-2-3-Reactive-ebook/dp/B086722L4L/ref=sr_1_2
 
 * Kotlin Cookbook, me, O'Reilly
 https://learning.oreilly.com/library/view/kotlin-cookbook/9781492046660/
