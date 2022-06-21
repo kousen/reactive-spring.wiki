@@ -1,6 +1,4 @@
-== Learning Spring and Spring Boot
-
-O'Reilly Media course for https://www.safaribooksonline.com[Safari Books Online]
+== Reactive Spring
 
 Ken Kousen +
 ken.kousen@kousenit.com +
@@ -18,7 +16,7 @@ Set-up info:
 
 * *Java 8* or above
 * Spring 5 (requires Java 8)
-* Spring Boot 2.0
+* Spring Boot 2+
 
 TIP: We will use the Spring Initializr to generate apps, so the only requirement for installation is Java 8.
 
@@ -122,12 +120,10 @@ In general, Spring provides a managed infrastructure for your app.
 
 Spring home page is https://spring.io .
 
-Docs for 5.1.0.GA version:
+Reference and API docs:
 
-- https://docs.spring.io/spring/docs/5.1.0.RELEASE/spring-framework-reference/
-- https://docs.spring.io/spring/docs/5.1.0.RELEASE/javadoc-api/
-
-The reactive features are in the "WebFlux" module, https://docs.spring.io/spring/docs/5.1.0.RELEASE/spring-framework-reference/web-reactive.html
+- https://docs.spring.io/spring-framework/docs/current/reference/html/web-reactive.html
+- https://docs.spring.io/spring-framework/docs/current/javadoc-api/
 
 New client class: `WebClient`, handles `Flux` and `Mono`.
 
@@ -139,7 +135,7 @@ WebFlux supports two programming models:
 New reactive driver for relational databases project: 
 https://github.com/r2dbc[R2DBC], Reactive Relational Database Connectivity
 
-Home page is at https://r2dbc.io (currently redirects to GitHub project lined above).
+Home page is at https://r2dbc.io .
 
 InfoQ article:
 
@@ -164,18 +160,18 @@ New functional interfaces in `java.util.function` package:
 
 For each of those, there are "primitive" variations:
 
-- Consumer → IntConsumer, LongConsumer, DoubleConsumer
-- Supplier → same, and BooleanSupplier
-- Predicate → int, long, and double
-- Function → IntFunction<R>, …; ToIntFunction<T>
- ** If T and R are the same type, it's called a UnaryOperator<T>
+- `Consumer` → `IntConsumer`, `LongConsumer`, `DoubleConsumer`
+- `Supplier` → same, and `BooleanSupplier`
+- `Predicate` → int, long, and double
+- `Function` → `IntFunction<R>`, …; `ToIntFunction<T>`
+ ** If T and R are the same type, it's called a `UnaryOperator<T>`
 
 There are also "binary" types:
 
-- BiConsumer<T,U>:  void accept(T, U)
-- BiPredicate<T,U> returns boolean
-- BiFunction<T,U,R>:  R apply(T,U)
- ** if T, U, and R are all the same type, BinaryOperator
+- `BiConsumer<T,U>`:  `void accept(T, U)`
+- `BiPredicate<T,U>` returns boolean
+- `BiFunction<T,U,R>`:  `R apply(T,U)`
+ ** if T, U, and R are all the same type, `BinaryOperator<T>`
 
 === Dealing with `Optional` types
 
@@ -183,7 +179,6 @@ Say we did `findById(int)` which returns `Optional<Officer>`. We can process the
 
  - `findById(int).orElse(new Officer(...))`, or
  - `findById(int).orElseGet(() → new Officer(...))`
-
 
 
 == References and Resources
@@ -197,8 +192,8 @@ https://learning.oreilly.com/learning-paths/learning-path-spring/9781492055334/
 * Learning Spring Boot 2.0, Greg Turnquist (Packt Publishing)
 https://www.safaribooksonline.com/library/view/learning-spring-boot/9781786463784/
 
-* _Spring in Action, 5th edition_ (Manning)
-https://www.manning.com/books/spring-in-action-fifth-edition
+* _Spring in Action, 6th edition_ (Manning)
+https://www.manning.com/books/spring-in-action-sixth-edition
 
 * _Fundamentals of Software Architecture_, Ford and Richards, O'Reilly
 https://learning.oreilly.com/library/view/fundamentals-of-software/9781492043447/
